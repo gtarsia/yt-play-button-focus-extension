@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Play Button Auto-Focus",
+  "version": "0.1",
+  "description": "Automatically focus the YouTube play button on page load.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["focus_play_button.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
